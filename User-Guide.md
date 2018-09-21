@@ -11,8 +11,7 @@ All .bin files in data folder will be converted and the result should looks like
 ```SConvert ver. 1.0b build 1 16/09/2018 
 Web: <https://github.com/plamenbe/SConvert>
 Program converts .bin file into GeoSIG ASCII file format.
-GeoSIG ASCII files can be viewed with GeoDAS software 
-<https://www.geosig.com/>.
+GeoSIG ASCII files can be viewed with GeoDAS software <https://www.geosig.com/>.
 
 mpu-001_00.bin: [==========] 2446 records -> 2018-08-21_09-46-49_mpu-001_00.txt
 ```
